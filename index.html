@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cool Profile</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body {
+            background: linear-gradient(135deg, #1e1e2f, #252540);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .profile-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            width: 350px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover { transform: translateY(-10px); }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #00d2ff;
+            margin-bottom: 15px;
+        }
+
+        h2 { font-size: 24px; margin-bottom: 5px; color: #00d2ff; }
+        p.location { font-size: 14px; color: #ccc; margin-bottom: 20px; }
+
+        .social-links { display: flex; justify-content: center; gap: 15px; }
+
+        .social-links a {
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 12px;
+            transition: 0.3s;
+            color: white;
+        }
+
+        .fb { background: #1877F2; }
+        .insta { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+        .wa { background: #25D366; }
+
+        .social-links a:hover { opacity: 0.8; transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+    <img src="IMG-20251031-210602.jpg" alt="Basudev Bosu Turjo" class="profile-pic">
+    
+        <h2>Basudev Bosu Turjo</h2>
+        <p class="location">📍Raigonj,Sirajgonj</p>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1BjfhmX48E/" class="fb">Facebook</a>
+            <a href="https://www.instagram.com/turjo__9542?igsh=MWVyOG9tdzJ3dmJ0OQ==" class="insta">Instagram</a>
+            <a href="https://wa.me/01642139542" class="wa">WhatsApp</a>
+        </div>
+    </div>
+
+</body>
+</html>
